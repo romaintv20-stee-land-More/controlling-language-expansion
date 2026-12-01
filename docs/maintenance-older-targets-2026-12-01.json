@@ -1,0 +1,78 @@
+{
+  "1.20.1": {
+    "candidate": "Controlling-Language-Expansion-1.0.2-beta-mc1.20.1.jar",
+    "pending": {
+      "enp": [
+        "options.key",
+        "options.showAll",
+        "options.showNone",
+        "options.sortNone"
+      ],
+      "enws": [
+        "options.category",
+        "options.confirmReset",
+        "options.key",
+        "options.sort",
+        "options.sortNone",
+        "options.toggleFree"
+      ],
+      "fil_ph": [
+        "options.key"
+      ],
+      "tl_ph": [
+        "options.key"
+      ]
+    },
+    "runtime_tested": false,
+    "search_included": false,
+    "sha256": "afe68e0693214bd6afa940fbae392cfc5c8fc913f2d85c22e57d384a1062eb01",
+    "source_jar": "Controlling-Language-Expansion-1.0.0-mc1.20-1.20.4.jar",
+    "stats": {
+      "literal": 180,
+      "pending": 12,
+      "removed_obsolete": 0,
+      "removed_official": 0
+    },
+    "upstream_file_id": 4646682
+  },
+  "1.21.1": {
+    "candidate": "Controlling-Language-Expansion-1.0.2-beta-mc1.21.1.jar",
+    "pending": {
+      "enp": [
+        "options.showAll",
+        "options.showNone",
+        "options.sortKeyAZ",
+        "options.sortKeyZA",
+        "options.sortNone"
+      ],
+      "enws": [
+        "options.confirmReset",
+        "options.sort",
+        "options.sortKeyAZ",
+        "options.sortKeyZA",
+        "options.sortNone",
+        "options.toggleFree"
+      ],
+      "fil_ph": [
+        "options.sortKeyAZ",
+        "options.sortKeyZA"
+      ],
+      "tl_ph": [
+        "options.sortKeyAZ",
+        "options.sortKeyZA"
+      ]
+    },
+    "runtime_tested": false,
+    "search_included": false,
+    "sha256": "8f640fbb104c9eb32b5b772e40de5bec4d164cfbdef7d5951c1ce4343509df52",
+    "source_jar": "Controlling-Language-Expansion-1.0.0-mc1.20.5-1.21.8.jar",
+    "stats": {
+      "literal": 184,
+      "pending": 15,
+      "removed_obsolete": 181,
+      "removed_official": 2,
+      "reused": 4
+    },
+    "upstream_file_id": 9874881
+  }
+}

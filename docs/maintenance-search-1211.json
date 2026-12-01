@@ -1,0 +1,21 @@
+﻿{
+    "bytes":  49350,
+    "compiled_search_classes":  4,
+    "loader":  "neoforge",
+    "minecraft":  "1.21.1",
+    "name":  "Controlling-Language-Expansion-1.0.2-beta-mc1.21.1-neoforge-search.jar",
+    "official_overlap":  0,
+    "remaining_specialist_keys":  {
+
+                                  },
+    "runtime_tested":  true,
+    "sha256":  "87302345d77f68f78cad54aa97d8db444385b0d3b92e777bc8eaf3e0118d77b0",
+    "source_compiled_against":  "NeoForge 21.1.248",
+    "upstream":  "19.0.7",
+    "runtime_checks":  [
+                           "NeoForge 21.1.248 client main menu reached with Controlling 19.0.7, Searchables 1.0.2 and addon",
+                           "Language search displayed",
+                           "francais matched Canada, Switzerland, France",
+                           "Clear restored list"
+                       ]
+}

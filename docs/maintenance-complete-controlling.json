@@ -1,0 +1,23 @@
+{
+  "Controlling-Language-Expansion-1.0.2-beta-mc1.20.1.jar": {
+    "added": 12,
+    "missing_keys": 0,
+    "sha256": "84c731a5320149d599aafdf782b9e06e3fb56bf5cbf35a1dd3e523ad9a16dac1",
+    "runtime_tested": false,
+    "note": "English regional variants and Filipino keyboard terminology use explicit English labels where appropriate; not claimed as native-reviewed translations."
+  },
+  "Controlling-Language-Expansion-1.0.2-beta-mc1.21.1-neoforge-search.jar": {
+    "added": 11,
+    "missing_keys": 0,
+    "sha256": "87302345d77f68f78cad54aa97d8db444385b0d3b92e777bc8eaf3e0118d77b0",
+    "runtime_tested": false,
+    "note": "English regional variants and Filipino keyboard terminology use explicit English labels where appropriate; not claimed as native-reviewed translations."
+  },
+  "Controlling-Language-Expansion-1.0.2-beta-mc1.21.1.jar": {
+    "added": 15,
+    "missing_keys": 0,
+    "sha256": "2ea9bd88f2ce46e89e2e6e839a2b51e5b6aa56b3d05ba7f6e1715c67b9ae3d0f",
+    "runtime_tested": false,
+    "note": "English regional variants and Filipino keyboard terminology use explicit English labels where appropriate; not claimed as native-reviewed translations."
+  }
+}
