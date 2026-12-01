@@ -1,0 +1,34 @@
+{
+  "minecraft": "26.3",
+  "upstream": "26.3.4",
+  "candidate": "Controlling-Language-Expansion-1.0.2-mc26.3.jar",
+  "sha256": "7de73eca57049f7c4a74613ea9a7aa6d3ecbaac1a29f85e35ffd37bc6e066bce",
+  "locales": 126,
+  "entries": 1109,
+  "official_overlap": 0,
+  "obsolete_keys": 0,
+  "marathi_resources_unchanged": true,
+  "previous_beta_runtime_passed": true,
+  "stable_artifact_runtime_tested": true,
+  "publication_ready": true,
+  "bosnian_patch": {
+    "options.showNone": "Nedodijeljene",
+    "options.toggleFree": "Slobodne tipke",
+    "options.sort": "Sortiraj",
+    "options.sortNone": "Bez reda"
+  },
+  "client_startup_passed": true,
+  "bosnian_keybind_search_passed": true,
+  "conflict_filter_passed": true,
+  "release_stage": "release",
+  "tested_loader": "NeoForge 26.3.0.118",
+  "tested_java": 25,
+  "curseforge_project_id": 1686955,
+  "curseforge_status": "submitted; uploading",
+  "fabric_runtime_tested": false,
+  "known_limitations": [
+    "One Bosnian sort label remains clipped in small windows",
+    "Native linguistic review incomplete",
+    "Sound device unavailable in test environment"
+  ]
+}
