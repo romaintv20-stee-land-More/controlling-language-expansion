@@ -6,20 +6,36 @@
   "name": "Controlling-Language-Expansion-1.0.2-mc1.21.1-neoforge-search.jar",
   "official_overlap": 0,
   "remaining_specialist_keys": {},
-  "runtime_tested": false,
+  "runtime_tested": true,
   "sha256": "af5c6488940bf09708d5721bfad4ed3ec193d6e8be7fb7d115a6c01a76def637",
   "source_compiled_against": "NeoForge 21.1.248",
   "upstream": "19.0.7",
   "candidate": "Controlling-Language-Expansion-1.0.2-mc1.21.1-neoforge-search.jar",
   "previous_beta_runtime_passed": true,
-  "stable_artifact_runtime_tested": false,
-  "publication_ready": false,
+  "stable_artifact_runtime_tested": true,
+  "publication_ready": true,
   "resources_unchanged": true,
-  "curseforge_status": "not submitted",
+  "curseforge_status": "submitted; uploading",
   "prior_beta_runtime_checks": [
     "NeoForge 21.1.248 client main menu reached with Controlling 19.0.7, Searchables 1.0.2 and addon",
     "Language search displayed",
     "francais matched Canada, Switzerland, France",
     "Clear restored list"
-  ]
+  ],
+  "locales": 116,
+  "entries": 1196,
+  "obsolete_keys": 0,
+  "release_stage": "release",
+  "client_startup_passed": true,
+  "bosnian_keybind_search_passed": true,
+  "conflict_filter_toggle_passed": true,
+  "accent_insensitive_language_search_passed": true,
+  "language_search_clear_passed": true,
+  "tested_loader": "NeoForge 21.1.248",
+  "tested_java": 21,
+  "known_limitations": [
+    "Some Bosnian labels clipped at small window size",
+    "Native linguistic review incomplete"
+  ],
+  "last_check": "2026-12-02"
 }
