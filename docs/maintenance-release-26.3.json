@@ -24,11 +24,13 @@
   "tested_loader": "NeoForge 26.3.0.118",
   "tested_java": 25,
   "curseforge_project_id": 1686955,
-  "curseforge_status": "submitted; uploading",
+  "curseforge_status": "approved",
   "fabric_runtime_tested": false,
   "known_limitations": [
     "One Bosnian sort label remains clipped in small windows",
     "Native linguistic review incomplete",
     "Sound device unavailable in test environment"
-  ]
+  ],
+  "last_check": "2026-12-02",
+  "observed_downloads": 9
 }
