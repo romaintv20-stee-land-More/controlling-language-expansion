@@ -1,13 +1,13 @@
 {
   "minecraft": "1.20.1",
   "candidate": "Controlling-Language-Expansion-1.0.2-mc1.20.1-forge.jar",
-  "sha256": "4369779ae1469bc397fcd49878da360ae244284b7fdc70ea9052c15665f00058",
+  "sha256": "fc1f93751815d709f30d8ac96bb26e70fb7c1a2e7ef165bc77e35b1cc2ffaa66",
   "upstream": "12.0.2",
   "locales": 95,
   "entries": 1135,
   "official_overlap": 0,
   "obsolete_keys": 0,
-  "resources_unchanged": true,
+  "resources_unchanged": false,
   "pack_format": 15,
   "runtime_tested": false,
   "publication_ready": false,
@@ -18,5 +18,14 @@
   "searchables_version": "1.0.3",
   "searchables_sha512": "185617d6d446f3d4ef6c7d5c6ee4e2fb731a89f7495157313b21292ec6b8e3dbcc10c0379ab49ecb2d0c64d0a78df74750d7f7336d5e6c43516a7c92f278c0a2",
   "first_launch_failed": "Upstream controlling.mixins.json AccessScreen SRG field f_169369_ unresolved in ForgeGradle dev mappings",
-  "qa_remap_configured": true
+  "qa_remap_configured": true,
+  "previous_artifact_sha256": "4369779ae1469bc397fcd49878da360ae244284b7fdc70ea9052c15665f00058",
+  "previous_artifact_controls_and_search_passed": true,
+  "bosnian_patch": {
+    "options.showNone": "Bez dodjele",
+    "options.toggleFree": "Slob. tipke",
+    "options.sort": "Sort.",
+    "options.sortNone": "Nema"
+  },
+  "remaining_qa": "Retest shortened labels on exact new artifact"
 }
