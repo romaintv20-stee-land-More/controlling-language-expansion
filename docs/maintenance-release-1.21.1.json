@@ -15,7 +15,7 @@
   "stable_artifact_runtime_tested": true,
   "publication_ready": true,
   "resources_unchanged": true,
-  "curseforge_status": "submitted; uploading",
+  "curseforge_status": "approved",
   "prior_beta_runtime_checks": [
     "NeoForge 21.1.248 client main menu reached with Controlling 19.0.7, Searchables 1.0.2 and addon",
     "Language search displayed",
@@ -37,5 +37,6 @@
     "Some Bosnian labels clipped at small window size",
     "Native linguistic review incomplete"
   ],
-  "last_check": "2026-12-02"
+  "last_check": "2026-12-02",
+  "observed_downloads": 7
 }
